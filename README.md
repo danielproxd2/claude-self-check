@@ -5,18 +5,27 @@ command and answer about three questions. In testing, setup took about 5 to 17 m
 
 ## Install
 
+With npm:
+
+```bash
+npx claude-self-check@latest
+```
+
+Or with git:
+
 ```bash
 git clone https://github.com/danielproxd2/claude-self-check.git ~/.claude/skills/claude-self-check
 ```
 
-That puts one instruction file in Claude Code's skills folder. Then open a new Claude Code session in
+Both put one instruction file in Claude Code's skills folder. Then open a new Claude Code session in
 a repo and type:
 
 ```
 /claude-self-check
 ```
 
-To update it, run `git -C ~/.claude/skills/claude-self-check pull`. To remove it, delete `~/.claude/skills/claude-self-check`.
+To update it, run the npm command again, or `git -C ~/.claude/skills/claude-self-check pull` if you
+used git. To remove it, delete `~/.claude/skills/claude-self-check`.
 
 ## What it does
 
