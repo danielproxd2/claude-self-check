@@ -1,0 +1,12 @@
+{
+  "name": "claude-self-check",
+  "version": "0.1.0",
+  "description": "Installs claude-self-check, an unofficial Claude Code skill that sets up a repo so Claude can check its own work there.",
+  "bin": { "claude-self-check": "install.js" },
+  "files": ["install.js", "SKILL.md"],
+  "engines": { "node": ">=18" },
+  "repository": { "type": "git", "url": "git+https://github.com/danielproxd2/claude-self-check.git" },
+  "keywords": ["claude-code", "skill", "verify"],
+  "author": "danielproxd2",
+  "license": "MIT"
+}
